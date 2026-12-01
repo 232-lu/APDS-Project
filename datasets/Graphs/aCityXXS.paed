@@ -1,0 +1,21 @@
+8
+19;Parallelepiped Mk I;Goodwin, Hicks and Lopez;GLASS
+44;Aluminum tetrahedron Mk II;Robinson and Sons;METAL
+25;Polystyrene triangular prism edge type 1;Goodwin, Hicks and Lopez;PLASTIC
+43;Wax cube Mk II;Ortega, Maddox and Jackson;ORGANIC
+28;Aluminum hemisphere mid-grade salvage;Goodwin, Hicks and Lopez;METAL
+27;Torus Catun No.1;Goodwin, Hicks and Lopez;PLASTIC
+4;Wax torus edge type 3;Robinson and Sons;ORGANIC
+20;Wax tetrahedron Catun No.1;Robinson and Sons;ORGANIC
+11
+4;20;30;GLASS
+44;25;27;ORGANIC
+19;25;16;ORGANIC
+19;4;19;PLASTIC
+44;43;26;GLASS
+25;4;20;METAL
+19;28;28;PLASTIC
+19;20;11;METAL
+27;19;23;ORGANIC
+25;28;30;METAL
+28;4;24;NONE

@@ -1,0 +1,79 @@
+32
+90;Copper parallelepiped rusted junk;Thompson LLC;METAL
+154;Reflective glass square pyramid Mk I;Liu-Hardy;GLASS
+209;Polyethylene parallelepiped Mk I;Thompson LLC;PLASTIC
+126;Wax icosahedron Catun No.2;Miller Inc;ORGANIC
+5;Reflective glass pentagonal prism edge type 3;Miller Inc;GLASS
+112;Polyvinyl hexagonal prism Meitou;Miller Inc;PLASTIC
+78;Hexagonal prism Catun No.2;Cruz, Wallace and Smith;PLASTIC
+131;Reflective glass torus edge type 2;Cruz, Wallace and Smith;GLASS
+280;Polystyrene octahedron edge type 1;Carpenter LLC;PLASTIC
+23;Reflective glass torus Catun No.1;Carpenter LLC;GLASS
+100;Square pyramid Meitou;Liu-Hardy;METAL
+13;Frosted glass triangular prism Catun No.2;Thompson LLC;GLASS
+170;Tinted glass tetrahedron Meitou;Miller Inc;GLASS
+184;Reflective glass pentagonal pyramid Mk II;Frey, Gomez and Ramos;GLASS
+217;Wax cone rusted junk;Thompson LLC;ORGANIC
+137;Tinted glass hexagonal pyramid edge type 2;Frey, Gomez and Ramos;GLASS
+22;Polyethylene icosahedron Mk II;Frey, Gomez and Ramos;PLASTIC
+63;Tinted glass hexagonal prism Mk II;Frey, Gomez and Ramos;GLASS
+50;Reflective glass parallelepiped mid-grade salvage;Carpenter LLC;GLASS
+1;Iron icosahedron Catun No.2;Carpenter LLC;METAL
+306;Hemisphere edge type 2;Thompson LLC;ORGANIC
+53;Hexagonal prism Catun No.2;Miller Inc;PLASTIC
+132;Wood pentagonal pyramid Catun No.3;Miller Inc;ORGANIC
+193;Polystyrene octahedron edge type 2;Cruz, Wallace and Smith;PLASTIC
+291;Iron ellipsoid Mk III;Thompson LLC;METAL
+210;Wax tetrahedron Catun No.2;Thompson LLC;ORGANIC
+274;Fabric parallelepiped Meitou;Cruz, Wallace and Smith;ORGANIC
+307;Sphere edge type 2;Thompson LLC;GLASS
+32;Polyethylene torus Catun No.3;Thompson LLC;PLASTIC
+286;Aluminum octahedron Mk III;Thompson LLC;METAL
+35;Polyethylene icosahedron Mk I;Cruz, Wallace and Smith;PLASTIC
+133;Iron octahedron Catun No.2;Miller Inc;METAL
+45
+23;280;29;METAL
+126;100;20;NONE
+63;209;19;PLASTIC
+217;184;20;METAL
+1;100;30;GLASS
+32;53;16;METAL
+90;170;27;ORGANIC
+126;217;21;NONE
+306;209;26;NONE
+112;100;13;NONE
+306;23;24;NONE
+13;32;30;GLASS
+210;53;22;PLASTIC
+132;23;24;NONE
+13;307;27;NONE
+90;131;17;GLASS
+22;32;17;ORGANIC
+210;50;22;PLASTIC
+286;32;23;GLASS
+78;22;21;NONE
+137;78;14;GLASS
+1;53;16;NONE
+286;291;23;NONE
+274;53;23;PLASTIC
+286;50;23;GLASS
+306;307;13;NONE
+1;154;27;NONE
+63;154;11;NONE
+1;78;28;ORGANIC
+193;280;12;PLASTIC
+133;132;24;PLASTIC
+13;131;30;GLASS
+112;126;14;GLASS
+1;209;13;GLASS
+193;100;23;ORGANIC
+53;23;10;GLASS
+307;193;27;ORGANIC
+35;132;10;METAL
+32;184;21;METAL
+35;184;17;GLASS
+133;210;11;NONE
+90;13;27;METAL
+50;280;17;ORGANIC
+5;217;19;METAL
+209;53;18;PLASTIC

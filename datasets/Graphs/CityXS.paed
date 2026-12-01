@@ -1,0 +1,51 @@
+16
+124;Wood cylinder edge type 2;Myers-Valencia;ORGANIC
+130;Tinted glass square pyramid Mk III;Myers-Valencia;GLASS
+5;Copper icosahedron Catun No.1;Williams LLC;METAL
+97;Polyvinyl ellipsoid Mk II;Myers-Valencia;PLASTIC
+89;Aluminum pentagonal pyramid edge type 2;Myers-Valencia;METAL
+104;Polystyrene cube Catun No.1;Williams, Watson and Ray;PLASTIC
+81;Aluminum hexagonal pyramid Catun No.1;Myers-Valencia;METAL
+113;Wax square pyramid Catun No.3;Williams, Watson and Ray;ORGANIC
+38;Polyvinyl cone Meitou;Williams, Watson and Ray;PLASTIC
+149;Polyethylene pentagonal pyramid Mk I;Williams LLC;PLASTIC
+17;Polystyrene dodecahedron Meitou;Williams, Watson and Ray;PLASTIC
+52;Reflective glass triangular prism Mk I;Williams, Watson and Ray;GLASS
+127;Tinted glass icosahedron rusted junk;Williams, Watson and Ray;GLASS
+159;Tinted glass tetrahedron Meitou;Myers-Valencia;GLASS
+66;Wood parallelepiped Catun No.1;Douglas-Sanders;ORGANIC
+79;Polyethylene pentagonal prism mid-grade salvage;Douglas-Sanders;PLASTIC
+33
+113;38;22;NONE
+17;38;27;PLASTIC
+79;5;28;GLASS
+104;113;23;GLASS
+124;79;12;GLASS
+5;89;24;NONE
+79;124;25;NONE
+104;66;17;ORGANIC
+66;38;17;ORGANIC
+38;149;24;ORGANIC
+130;52;11;ORGANIC
+97;79;18;GLASS
+17;113;23;NONE
+113;17;10;NONE
+104;97;28;PLASTIC
+79;17;11;METAL
+127;130;19;GLASS
+127;97;29;METAL
+159;52;13;NONE
+52;97;15;NONE
+5;38;13;METAL
+97;124;23;PLASTIC
+38;81;14;METAL
+97;89;29;METAL
+130;149;17;GLASS
+104;130;29;PLASTIC
+17;130;23;METAL
+149;5;28;NONE
+17;89;20;METAL
+5;17;12;ORGANIC
+113;81;21;GLASS
+113;124;10;PLASTIC
+104;5;21;PLASTIC

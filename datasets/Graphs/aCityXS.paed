@@ -1,0 +1,41 @@
+16
+67;Triangular prism Catun No.2;Fleming, Mccormick and Avila;ORGANIC
+87;Iron tetrahedron Mk I;Baird and Sons;METAL
+119;Fabric tetrahedron Catun No.1;Jones Inc;ORGANIC
+123;Tinted glass icosahedron rusted junk;Dennis, Hernandez and Holland;GLASS
+101;Tinted glass cube Mk I;Jones Inc;GLASS
+77;Wax parallelepiped Mk II;Dennis, Hernandez and Holland;ORGANIC
+134;Polystyrene hexagonal prism Mk II;Dennis, Hernandez and Holland;PLASTIC
+128;Iron tetrahedron Catun No.3;Baird and Sons;METAL
+121;Wood cone mid-grade salvage;Jones Inc;ORGANIC
+118;Copper hemisphere edge type 3;Baird and Sons;METAL
+84;Wax triangular prism Mk III;Baird and Sons;ORGANIC
+78;Iron hexagonal prism edge type 1;Fleming, Mccormick and Avila;METAL
+27;Tinted glass cone edge type 2;Fleming, Mccormick and Avila;GLASS
+26;Wood pentagonal pyramid Mk III;Dennis, Hernandez and Holland;ORGANIC
+103;Copper cuboid Mk II;Baird and Sons;METAL
+8;Copper square pyramid Catun No.1;Baird and Sons;METAL
+23
+77;103;13;METAL
+119;103;24;PLASTIC
+119;121;13;GLASS
+78;134;14;GLASS
+8;103;23;NONE
+121;27;23;PLASTIC
+8;128;25;GLASS
+8;123;28;GLASS
+123;103;12;PLASTIC
+78;101;14;METAL
+121;134;21;PLASTIC
+78;8;19;ORGANIC
+8;134;10;ORGANIC
+67;103;19;GLASS
+101;77;19;GLASS
+84;87;25;GLASS
+121;118;22;NONE
+67;118;14;NONE
+8;27;29;METAL
+119;78;22;ORGANIC
+101;134;11;METAL
+26;67;12;ORGANIC
+84;128;13;NONE
